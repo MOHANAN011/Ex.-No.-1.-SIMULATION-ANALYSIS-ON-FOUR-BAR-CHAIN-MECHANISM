@@ -20,11 +20,11 @@
 ###  ●	Geometry instruments.
 
 ## PROCEDURE:
-###1. Draw a horizontal line AD of length 80 mm.
-###2. At A, Draw a line AB of length 40 mm at an angle of 78
-###3. With B as centre, BC = AD = 80mm draw an arc
-###4. With D as centre, CD = 80 mm draw another arc
-###5. Join BC and DC
+### 1. Draw a horizontal line AD of length 80 mm.
+### 2. At A, Draw a line AB of length 40 mm at an angle of 78
+### 3. With B as centre, BC = AD = 80mm draw an arc
+### 4. With D as centre, CD = 80 mm draw another arc
+### 5. Join BC and DC
 
 ### This is done using Virtual lab simulation
 
